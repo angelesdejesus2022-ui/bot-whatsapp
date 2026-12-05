@@ -674,7 +674,7 @@ def recibir_webhook():
 
                     executor.submit(
                         procesar_mensaje,
-                        f"whatsapp:{contacto}",
+                        contacto,
                         campo,
                         texto[:MAX_MESSAGE_CHARS],
                     )
